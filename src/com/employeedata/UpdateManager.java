@@ -7,7 +7,7 @@ import java.nio.file.*;
 
 public class UpdateManager {
     // base URL (no filename at the end)
-    private static final String GITHUB_RAW = "https://raw.githubusercontent.com/G1N404/updatemanager/refs/heads/main/update.java";
+    private static final String GITHUB_RAW = "https://raw.githubusercontent.com/G1N404/updatemanager/refs/heads/main";
 
     public void checkUpdates() {
         SwingWorker<Void, Void> worker = new SwingWorker<>() {
